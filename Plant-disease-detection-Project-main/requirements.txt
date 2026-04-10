@@ -1,0 +1,20 @@
+# Plant Disease Detection — Flask Backend Dependencies
+# Install with: pip install -r requirements.txt
+
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# TensorFlow — choose one based on your system:
+# For CPU only (most common, smaller download):
+tensorflow-cpu>=2.13.0
+# For GPU (Nvidia CUDA required):
+# tensorflow>=2.13.0
+
+numpy>=1.24.0
+werkzeug>=2.3.0
+
+# Pillow is required by tf.keras.utils.load_img
+Pillow>=10.0.0
+
+# WSGI HTTP Server for UNIX (for Render deployment)
+gunicorn>=21.2.0
